@@ -1,2 +1,3 @@
 step	commit	score	status	hypothesis
 0	e3f80cf	-15.127505	baseline	initial baseline (ok)
+1	efedcc2	-5.058047	keep	greedy nearest-neighbor heuristic
