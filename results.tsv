@@ -3,3 +3,4 @@ step	commit	score	status	hypothesis
 1	efedcc2	-5.058047	keep	greedy nearest-neighbor heuristic
 2	-	-inf	discard	broken experiment (demonstrates git discard) [invalid solution]
 3	9b41529	-4.584685	keep	nearest-neighbor + 2-opt local search
+4	-	-5.058047	discard	greedy nearest-neighbor heuristic [ok]
