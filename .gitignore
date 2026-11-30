@@ -1,0 +1,10 @@
+# Independent git worktrees (each tracked on its own orphan branch)
+/target/
+/evaluator/
+/agent/
+/ledger/
+
+# Python artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
